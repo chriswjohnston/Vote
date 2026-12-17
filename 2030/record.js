@@ -15,6 +15,25 @@
   [...new Set(issues.map(i => i.theme))].forEach(t => $('theme').add(new Option(t)));
   let view = 'issues';
 
+  // Source documents come from nipissing.news, which stays the neutral public record.
+  // AI summaries and anything else interpretive are deliberately not pulled in.
+  const NEWS = 'https://nipissing.news/';
+  let meetings = [];
+  const page = d => NEWS + 'meeting-detail.html?date=' + d + '&body=council';
+  const full = u => /^https?:\/\//i.test(u) ? u : NEWS + 'docs/' + u.replace(/^\/+/, '');
+  const a = (label, url) => `<a href="${esc(url)}" target="_blank" rel="noopener">${label}</a>`;
+  function documents(date) {
+    const m = meetings.find(x => x.date === date) || {};
+    const links = [a('Meeting page', page(date))];
+    [['Agenda', 'agenda'], ['Agenda package', 'package'], ['Minutes', 'minutes']].forEach(([label, k]) => {
+      const u = m[k + '_archived'] || m[k + '_url'];
+      if (u) links.push(a(label, full(u)));
+    });
+    (m.extra_docs || []).forEach(d => { const u = d.archived || d.url; if (u) links.push(a(esc(d.label), full(u))); });
+    if (m.video_url) links.push(a('Video', m.video_url));
+    return `<p class="docs"><strong>Public record:</strong> ${links.join(' · ')}</p>`;
+  }
+
   function filtered() {
     const q = norm($('q').value.trim()), th = $('theme').value, st = $('status').value, ty = $('type').value;
     return entries.filter(e => {
@@ -24,7 +43,7 @@
     });
   }
 
-  const item = (e, label) => `<li><span class="tag">${esc(e.type)} · ${esc(label)}</span><br>${esc(e.text)}</li>`;
+  const item = (e, label) => `<li><span class="tag">${esc(e.type)} · ${a(esc(label), page(post[e.post].meeting))}</span><br>${esc(e.text)}</li>`;
 
   function render() {
     const list = filtered(), narrowed = ['q', 'theme', 'status', 'type'].some(k => $(k).value);
@@ -49,7 +68,9 @@
         if (!hits.length) return;
         const grade = ps.map(p => p.grade).find(Boolean);
         html += `<details${open}><summary>${day(m)}<small>${grade ? 'Grade: ' + esc(grade) + ' · ' : ''}${ps.length} posts</small></summary>
+          ${documents(m)}
           ${hits.map(p => `<details class="inner"><summary>${esc(p.title)}<small>${esc(p.type)}${p.posted ? ' · posted ' + day(p.posted) : ''}</small></summary>
+          ${p.correction ? `<p class="callout">${link(p.correction)}</p>` : ''}
           <div class="post">${link(p.text)}</div></details>`).join('')}</details>`;
       });
     }
@@ -63,10 +84,10 @@
       const p = post[e.post], i = issue[e.issue];
       return [p.meeting, p.type, i.title, i.theme, i.status, e.type, e.text];
     }));
-    const a = document.createElement('a');
-    a.href = URL.createObjectURL(new Blob(['\ufeff' + rows.map(r => r.map(cell).join(',')).join('\r\n')], { type: 'text/csv' }));
-    a.download = 'council-record.csv';
-    a.click();
+    const dl = document.createElement('a');
+    dl.href = URL.createObjectURL(new Blob(['\ufeff' + rows.map(r => r.map(cell).join(',')).join('\r\n')], { type: 'text/csv' }));
+    dl.download = 'council-record.csv';
+    dl.click();
   };
   document.querySelectorAll('[data-view]').forEach(b => b.onclick = () => {
     view = b.dataset.view;
@@ -75,4 +96,15 @@
   });
   ['q', 'theme', 'status', 'type'].forEach(k => $(k).addEventListener('input', render));
   render();
+
+  // Loaded after the first render so the record still works if nipissing.news is unreachable.
+  fetch(NEWS + 'data/canonical/meetings.json')
+    .then(r => r.ok ? r.json() : Promise.reject())
+    .then(d => {
+      meetings = d.meetings;
+      const open = [...document.querySelectorAll('#out details')].map(x => x.open);
+      render();
+      document.querySelectorAll('#out details').forEach((x, i) => { x.open = open[i]; });
+    })
+    .catch(() => {});
 })();
