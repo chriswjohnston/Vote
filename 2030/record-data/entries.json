@@ -1,0 +1,530 @@
+[
+ {
+  "post": "p1",
+  "issue": "statutory",
+  "type": "Question",
+  "text": "Why are some statutory appointments made by by-law and others by resolution?"
+ },
+ {
+  "post": "p1",
+  "issue": "statutory",
+  "type": "Bad",
+  "text": "Previous livestock valuer appointments expired November 15, leaving at least 66.5 hours without one unless extended."
+ },
+ {
+  "post": "p1",
+  "issue": "statutory",
+  "type": "Bad",
+  "text": "R2026-229 proposes one valuer (the Mayor) instead of two, with no dates and no provision for continuity."
+ },
+ {
+  "post": "p1",
+  "issue": "statutory",
+  "type": "Proposal",
+  "text": "Adopt dedicated appointment by-laws, appoint at least two valuers, and have appointments last until a successor is named."
+ },
+ {
+  "post": "p1",
+  "issue": "templates",
+  "type": "Proposal",
+  "text": "List each appointment as its own agenda item or sub-item."
+ },
+ {
+  "post": "p1",
+  "issue": "committees",
+  "type": "Question",
+  "text": "Barton (Library) and Rennette (Museum) seemed the natural fits, but the proposal reverses them. How were assignments decided?"
+ },
+ {
+  "post": "p1",
+  "issue": "integrity",
+  "type": "Bad",
+  "text": "Retirement letter dated September 23 first appears November 17, leaving a tight window to replace him."
+ },
+ {
+  "post": "p1",
+  "issue": "tech",
+  "type": "Question",
+  "text": "Where are the three outgoing Councillors' phones, and what will new ones cost?"
+ },
+ {
+  "post": "p1",
+  "issue": "tech",
+  "type": "Proposal",
+  "text": "Set a four-year technology plan for Council instead of isolated purchases."
+ },
+ {
+  "post": "p1",
+  "issue": "docs",
+  "type": "Bad",
+  "text": "Petition, funding application, transfer agreement, RFP and accounts detail are not in the package."
+ },
+ {
+  "post": "p1",
+  "issue": "docs",
+  "type": "Proposal",
+  "text": "Set a standard that supporting documents for resolutions are public, subject to privacy limits."
+ },
+ {
+  "post": "p2",
+  "issue": "conduct",
+  "type": "Good",
+  "text": "Council came dressed for the part; new nameplates."
+ },
+ {
+  "post": "p2",
+  "issue": "motions",
+  "type": "Bad",
+  "text": "Committee reports proceeded with no motion, the same practice as the 2022 inaugural meeting."
+ },
+ {
+  "post": "p2",
+  "issue": "conduct",
+  "type": "Good",
+  "text": "Shawn Mahoney gave a prepared, specific committee report."
+ },
+ {
+  "post": "p2",
+  "issue": "conduct",
+  "type": "Good",
+  "text": "Jake Barton kept asking for discussion before votes and caught a vote out of sequence."
+ },
+ {
+  "post": "p2",
+  "issue": "statutory",
+  "type": "Question",
+  "text": "\"Usually we'll find someone\" leaves open who is appointed as backup valuer."
+ },
+ {
+  "post": "p2",
+  "issue": "docs",
+  "type": "Good",
+  "text": "Hummel Bridge funding split explained (40/40/20); satisfied with the reason for keeping exact figures confidential."
+ },
+ {
+  "post": "p2",
+  "issue": "integrity",
+  "type": "Bad",
+  "text": "Nobody asked why the September retirement letter only reached Council in November."
+ },
+ {
+  "post": "p2",
+  "issue": "tech",
+  "type": "Good",
+  "text": "Equipment discussion drew out real differences; I think laptops are worth the money."
+ },
+ {
+  "post": "p2",
+  "issue": "amend",
+  "type": "Bad",
+  "text": "Long equipment debate and a pause without a motion to recess."
+ },
+ {
+  "post": "p2",
+  "issue": "amend",
+  "type": "Bad",
+  "text": "Phones motion became fewer phones plus laptops with only one vote."
+ },
+ {
+  "post": "p2",
+  "issue": "access",
+  "type": "Bad",
+  "text": "Livestream video stayed on with the audio muted."
+ },
+ {
+  "post": "p2",
+  "issue": "floor",
+  "type": "Bad",
+  "text": "Correspondence discussed before a motion; staff jumped in repeatedly."
+ },
+ {
+  "post": "p2",
+  "issue": "floor",
+  "type": "Proposal",
+  "text": "A public Committee of the Whole for costs, staff questions and options."
+ },
+ {
+  "post": "p3",
+  "issue": "holiday",
+  "type": "Bad",
+  "text": "Wolfe Lake would have 6 open hours from December 19 to January 2; Bear Creek 20."
+ },
+ {
+  "post": "p3",
+  "issue": "holiday",
+  "type": "Proposal",
+  "text": "Keep Wolfe Lake open until 2 p.m. on Christmas Eve and New Year's Eve."
+ },
+ {
+  "post": "p3",
+  "issue": "holiday",
+  "type": "Question",
+  "text": "If the same policy continues next year, the North would face the 6 hours. Check the next schedule."
+ },
+ {
+  "post": "p4",
+  "issue": "conduct",
+  "type": "Good",
+  "text": "Strong Museum update (Mahoney) and Eastholme and Pines updates (Yemm)."
+ },
+ {
+  "post": "p4",
+  "issue": "motions",
+  "type": "Bad",
+  "text": "Committee reports again proceeded with no motion."
+ },
+ {
+  "post": "p4",
+  "issue": "floor",
+  "type": "Bad",
+  "text": "Mayor went back to naming movers and seconders."
+ },
+ {
+  "post": "p4",
+  "issue": "holiday",
+  "type": "Bad",
+  "text": "Nobody questioned what the proposed holiday hours would mean for residents."
+ },
+ {
+  "post": "p4",
+  "issue": "docs",
+  "type": "Good",
+  "text": "Barton asked what changed in the Mutual Service Agreement and got a clear answer."
+ },
+ {
+  "post": "p4",
+  "issue": "tech",
+  "type": "Good",
+  "text": "Useful questions from Foote, Mahoney and Rennette on who needs phones. Draft returns December 15."
+ },
+ {
+  "post": "p4",
+  "issue": "conduct",
+  "type": "Bad",
+  "text": "The \"regular iPhones\" answer sounded tone-deaf."
+ },
+ {
+  "post": "p4",
+  "issue": "conduct",
+  "type": "Bad",
+  "text": "Barton took the Election Accessibility Report discussion further than needed, including deferral without a motion."
+ },
+ {
+  "post": "p4",
+  "issue": "docs",
+  "type": "Bad",
+  "text": "Recreation appointee names were blank in the public package, with no applicant list."
+ },
+ {
+  "post": "p4",
+  "issue": "spend",
+  "type": "Good",
+  "text": "Barton and Kris described ways to save on ROMA accommodation."
+ },
+ {
+  "post": "p4",
+  "issue": "spend",
+  "type": "Question",
+  "text": "What will actually be claimed for mileage with an electric car?"
+ },
+ {
+  "post": "p4",
+  "issue": "amend",
+  "type": "Bad",
+  "text": "ROMA resolution changed without a separate amendment vote."
+ },
+ {
+  "post": "p4",
+  "issue": "bill140",
+  "type": "Good",
+  "text": "Barton asked to bring Bill 140 correspondence forward December 15 for support; carried."
+ },
+ {
+  "post": "p4",
+  "issue": "motions",
+  "type": "Bad",
+  "text": "Bill 140 discussion continued after the vote with no motion."
+ },
+ {
+  "post": "p4",
+  "issue": "planning",
+  "type": "Good",
+  "text": "Mayor declared his pecuniary interest and left; Foote chaired."
+ },
+ {
+  "post": "p4",
+  "issue": "planning",
+  "type": "Good",
+  "text": "Real questions on Birchgrove, including runoff. Amendment approved, as I recommended."
+ },
+ {
+  "post": "p4",
+  "issue": "docs",
+  "type": "Bad",
+  "text": "14 submissions reported on Birchgrove; only five found in the published package."
+ },
+ {
+  "post": "p4",
+  "issue": "planning",
+  "type": "Bad",
+  "text": "No direction on my other recommendations (parking, environment, follow-ups, recordings, archives, by-laws)."
+ },
+ {
+  "post": "p4",
+  "issue": "floor",
+  "type": "Bad",
+  "text": "Speaking order not followed and staff spoke without being given the floor."
+ },
+ {
+  "post": "p4",
+  "issue": "amend",
+  "type": "Bad",
+  "text": "Break taken without a recess motion."
+ },
+ {
+  "post": "p4",
+  "issue": "spend",
+  "type": "Bad",
+  "text": "Council pay 2% and staff 3.1%; the larger expense got less scrutiny than it deserves."
+ },
+ {
+  "post": "p4",
+  "issue": "floor",
+  "type": "Bad",
+  "text": "Pay percentages debated before a complete proposal was on the floor."
+ },
+ {
+  "post": "p4",
+  "issue": "spend",
+  "type": "Bad",
+  "text": "Error found on a Museum-related account line; accounts carried without revision."
+ },
+ {
+  "post": "p4",
+  "issue": "conduct",
+  "type": "Good",
+  "text": "Far more questions at the table and engaged residents."
+ },
+ {
+  "post": "p4",
+  "issue": "access",
+  "type": "Bad",
+  "text": "Another resident found the meeting hard to follow: speakers, audio/video and what was being voted on."
+ },
+ {
+  "post": "p5",
+  "issue": "fire",
+  "type": "Question",
+  "text": "Why authorize the RFP before the new procurement rules, and which year (2028 or 2029) are we working to?"
+ },
+ {
+  "post": "p5",
+  "issue": "tech",
+  "type": "Bad",
+  "text": "Agenda calls the mobile device policy \"deferred\" and asks for approval; December 1 received it for review and comment."
+ },
+ {
+  "post": "p5",
+  "issue": "bill140",
+  "type": "Bad",
+  "text": "AORS, AMO and Ingersoll materials are not on the December 15 agenda."
+ },
+ {
+  "post": "p5",
+  "issue": "procure",
+  "type": "Good",
+  "text": "Draft procurement policy is back on the open agenda, and there is a closed session."
+ },
+ {
+  "post": "p6",
+  "issue": "integrity",
+  "type": "Question",
+  "text": "Staff recommend Probity despite a disclosed working relationship with the Municipal Administrator. How was that weighed?"
+ },
+ {
+  "post": "p6",
+  "issue": "integrity",
+  "type": "Question",
+  "text": "Is moving from a municipal lawyer worth a saving of under $2,000 a year?"
+ },
+ {
+  "post": "p6",
+  "issue": "integrity",
+  "type": "Question",
+  "text": "Only two submissions in a 14-day window. Who was invited?"
+ },
+ {
+  "post": "p6",
+  "issue": "procure",
+  "type": "Bad",
+  "text": "Resolution receives a draft that is not in the public package; the October 6 deadline passed."
+ },
+ {
+  "post": "p6",
+  "issue": "fire",
+  "type": "Question",
+  "text": "Show maintenance costs, lead times, financing and what changed since the fleet schedule."
+ },
+ {
+  "post": "p6",
+  "issue": "audit",
+  "type": "Bad",
+  "text": "Proposal follows the auditor to MNP with no competition or waiver, and no 2028 price."
+ },
+ {
+  "post": "p6",
+  "issue": "audit",
+  "type": "Proposal",
+  "text": "Issue a competitive RFP and let MNP, KPMG and others compete."
+ },
+ {
+  "post": "p6",
+  "issue": "reserves",
+  "type": "Bad",
+  "text": "Transfers requested with no amounts; Building Department listed in the agenda but not the resolution."
+ },
+ {
+  "post": "p6",
+  "issue": "reserves",
+  "type": "Question",
+  "text": "Where is the $70,000 for Chapman's Landing held?"
+ },
+ {
+  "post": "p6",
+  "issue": "reserves",
+  "type": "Proposal",
+  "text": "Publish an annual reserve reconciliation, with estimates until books close."
+ },
+ {
+  "post": "p6",
+  "issue": "templates",
+  "type": "Good",
+  "text": "New resolution format adds recorded votes, outcomes, deferrals and interests."
+ },
+ {
+  "post": "p6",
+  "issue": "tech",
+  "type": "Good",
+  "text": "Rogers proposal projects $34,584.76 in savings over three years."
+ },
+ {
+  "post": "p6",
+  "issue": "tech",
+  "type": "Question",
+  "text": "Was Bell/Rogers coverage compared, and why do line counts differ (15 vs 16)?"
+ },
+ {
+  "post": "p6",
+  "issue": "alerts",
+  "type": "Bad",
+  "text": "CodeRED to Voyent Alert proposed with no costs or comparison."
+ },
+ {
+  "post": "p6",
+  "issue": "donations",
+  "type": "Proposal",
+  "text": "Revisit the $100 practice, perhaps $250 within the $5,000 budget."
+ },
+ {
+  "post": "p6",
+  "issue": "bill140",
+  "type": "Question",
+  "text": "What happened to the Bill 140 request?"
+ },
+ {
+  "post": "p7",
+  "issue": "conduct",
+  "type": "Good",
+  "text": "Unscripted thank-you for the kids' run; specific Recreation and Police Services Board updates."
+ },
+ {
+  "post": "p7",
+  "issue": "motions",
+  "type": "Bad",
+  "text": "Committee reports without a resolution, third meeting in a row."
+ },
+ {
+  "post": "p7",
+  "issue": "conduct",
+  "type": "Bad",
+  "text": "A Councillor's Christmas sweater message was tone-deaf for an elected representative."
+ },
+ {
+  "post": "p7",
+  "issue": "spend",
+  "type": "Good",
+  "text": "Mahoney questioned the value of more councillor training; the motion was defeated."
+ },
+ {
+  "post": "p7",
+  "issue": "tech",
+  "type": "Good",
+  "text": "Rogers change weighed savings and coverage; carried."
+ },
+ {
+  "post": "p7",
+  "issue": "alerts",
+  "type": "Good",
+  "text": "Informative explanation (similar pricing, about $3,000 a year, year-to-year); carried."
+ },
+ {
+  "post": "p7",
+  "issue": "fire",
+  "type": "Good",
+  "text": "Mayor wanted the proposal back closer to budget time."
+ },
+ {
+  "post": "p7",
+  "issue": "amend",
+  "type": "Bad",
+  "text": "Fire apparatus item deferred informally, with no motion."
+ },
+ {
+  "post": "p7",
+  "issue": "reserves",
+  "type": "Bad",
+  "text": "Barton asked how much; no figures or estimates, and transfers were approved anyway."
+ },
+ {
+  "post": "p7",
+  "issue": "donations",
+  "type": "Bad",
+  "text": "Little appetite to raise the $100 donation."
+ },
+ {
+  "post": "p7",
+  "issue": "procure",
+  "type": "Bad",
+  "text": "Draft still not public and the resolution was never voted on. Revised draft expected."
+ },
+ {
+  "post": "p7",
+  "issue": "audit",
+  "type": "Bad",
+  "text": "All three years approved; no exemption or waiver identified and 2028 unpriced."
+ },
+ {
+  "post": "p7",
+  "issue": "integrity",
+  "type": "Good",
+  "text": "Confirmed the RFP was posted and emailed to Cunningham Swan."
+ },
+ {
+  "post": "p7",
+  "issue": "integrity",
+  "type": "Bad",
+  "text": "Appointment approved without answers on independence, scoring or legal expertise. Mahoney recused."
+ },
+ {
+  "post": "p7",
+  "issue": "spend",
+  "type": "Good",
+  "text": "Clear explanation of the borrowing authorization before approval."
+ },
+ {
+  "post": "p7",
+  "issue": "amend",
+  "type": "Bad",
+  "text": "Accounts question came after the accounts had carried."
+ }
+]

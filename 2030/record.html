@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Council Record · 2026–2030 — Chris Johnston</title>
+<meta name="robots" content="noindex, nofollow" />
+<link rel="stylesheet" href="style.css" />
+<style>
+.rec{max-width:860px;margin:0 auto;padding:3rem 1.25rem 5rem}
+.rec h1{font-size:clamp(2rem,6vw,3rem);line-height:1.05;letter-spacing:-.04em;margin:.4rem 0 .8rem}
+.rec p.lead{color:var(--ink-soft)}
+.rec-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.5rem 0}
+.rec-bar>*{font:inherit;font-size:.9rem;padding:.55rem .8rem;border:1px solid var(--line);border-radius:.7rem;background:#fff;color:var(--ink);cursor:pointer}
+.rec-bar input{flex:1 1 200px;cursor:text}
+.rec-bar button[aria-pressed=true]{background:var(--primary);color:#fff}
+.rec details{background:#fff;border:1px solid var(--line);border-radius:1rem;margin-bottom:.75rem;padding:1rem 1.15rem}
+.rec summary{cursor:pointer;font-weight:700}
+.rec small{display:block;color:var(--ink-soft);font-weight:500}
+.rec ul{list-style:none;margin-top:.8rem}
+.rec li{border-top:1px solid var(--line);padding:.6rem 0}
+.rec .tag{font-size:.7rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--secondary)}
+.rec a{color:var(--secondary);text-decoration:underline}
+.rec .post{white-space:pre-wrap;overflow-wrap:anywhere;font-size:.93rem;margin-top:.8rem}
+.rec .inner{box-shadow:none;margin-top:.75rem}
+</style>
+</head>
+<body class="page-body">
+<main class="rec">
+  <span class="section__eyebrow">2026–2030 term</span>
+  <h1>Council Record</h1>
+  <p class="lead">My observations and ratings from this term, filed by issue. These are my own views as a resident. Summaries and status reflect what I had posted at the time; the full posts are under Meetings.</p>
+  <div class="rec-bar">
+    <button type="button" data-view="issues" aria-pressed="true">Issues</button>
+    <button type="button" data-view="meetings" aria-pressed="false">Meetings</button>
+    <input type="search" id="q" placeholder="Search" aria-label="Search" />
+    <select id="theme" aria-label="Theme"><option value="">All themes</option></select>
+    <select id="status" aria-label="Status"><option value="">All statuses</option><option>Open</option><option>Partly addressed</option><option>Watching</option><option>Resolved</option></select>
+    <select id="type" aria-label="Type"><option value="">All types</option><option>Good</option><option>Bad</option><option>Question</option><option>Proposal</option></select>
+    <button type="button" id="csv">Download CSV</button>
+  </div>
+  <p id="count" class="lead" aria-live="polite"></p>
+  <div id="out">Loading…</div>
+</main>
+<script src="nav.js"></script>
+<script src="record.js"></script>
+</body>
+</html>

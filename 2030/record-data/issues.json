@@ -1,0 +1,170 @@
+[
+ {
+  "id": "motions",
+  "title": "Items discussed without a motion",
+  "theme": "Procedure",
+  "status": "Open",
+  "position": "A motion should be on the floor before an item is discussed (s. 2.13).",
+  "check": "Each meeting"
+ },
+ {
+  "id": "floor",
+  "title": "Chairing, speaking order and movers",
+  "theme": "Procedure",
+  "status": "Open",
+  "position": "A consistent process for motions, speaking turns and staff interventions.",
+  "check": "Each meeting"
+ },
+ {
+  "id": "amend",
+  "title": "Amendments, deferrals, recesses and votes",
+  "theme": "Procedure",
+  "status": "Open",
+  "position": "Vote on amendments separately; defer and recess by motion; finish every motion.",
+  "check": "Each meeting"
+ },
+ {
+  "id": "docs",
+  "title": "Supporting documents missing from agenda packages",
+  "theme": "Transparency",
+  "status": "Open",
+  "position": "Supporting documents should be public, or the reason they are not should be given.",
+  "check": "Each agenda"
+ },
+ {
+  "id": "access",
+  "title": "Meeting access, recordings and records",
+  "theme": "Transparency",
+  "status": "Open",
+  "position": "Make meetings and past decisions easy to follow.",
+  "check": ""
+ },
+ {
+  "id": "templates",
+  "title": "Resolution and agenda format",
+  "theme": "Transparency",
+  "status": "Partly addressed",
+  "position": "New templates are welcome; identify each appointment and require both signatures.",
+  "check": ""
+ },
+ {
+  "id": "statutory",
+  "title": "Statutory appointments and continuity",
+  "theme": "Appointments and oversight",
+  "status": "Open",
+  "position": "Dedicated by-laws, two valuers, in effect until a successor is appointed.",
+  "check": "Before the 2030 inaugural meeting"
+ },
+ {
+  "id": "committees",
+  "title": "Committee and board assignments",
+  "theme": "Appointments and oversight",
+  "status": "Watching",
+  "position": "Match Councillors’ interests and experience, and discuss it at the table.",
+  "check": "2030 inaugural meeting"
+ },
+ {
+  "id": "integrity",
+  "title": "Integrity Commissioner",
+  "theme": "Appointments and oversight",
+  "status": "Watching",
+  "position": "Independence and qualifications need public examination.",
+  "check": "Four-year appointment: late 2030"
+ },
+ {
+  "id": "procure",
+  "title": "Procurement By-law review",
+  "theme": "Money and procurement",
+  "status": "Open",
+  "position": "Finish the new rules, publish the draft, then buy.",
+  "check": "Next draft"
+ },
+ {
+  "id": "audit",
+  "title": "Auditor appointment",
+  "theme": "Money and procurement",
+  "status": "Open",
+  "position": "Changing firms should go through competition or an explicit waiver.",
+  "check": "2027 RFP status and the 2028 audit"
+ },
+ {
+  "id": "fire",
+  "title": "Pump #2 fire truck replacement",
+  "theme": "Money and procurement",
+  "status": "Watching",
+  "position": "Plan ahead, but settle timing, costs and procurement rules first.",
+  "check": "2027 budget"
+ },
+ {
+  "id": "reserves",
+  "title": "Reserves and financial reporting",
+  "theme": "Money and procurement",
+  "status": "Open",
+  "position": "An annual reconciliation that lets residents follow each dollar.",
+  "check": "Year-end 2026 and 2027 budget"
+ },
+ {
+  "id": "spend",
+  "title": "Council and staff pay, travel and accounts",
+  "theme": "Money and procurement",
+  "status": "Watching",
+  "position": "Give the larger expenses at least the same scrutiny.",
+  "check": "2027 budget"
+ },
+ {
+  "id": "tech",
+  "title": "Council and staff technology and phones",
+  "theme": "Money and procurement",
+  "status": "Partly addressed",
+  "position": "A planned, four-year approach to equipment.",
+  "check": "Three-year Rogers projection"
+ },
+ {
+  "id": "alerts",
+  "title": "Emergency alerting (Voyent Alert)",
+  "theme": "Services",
+  "status": "Watching",
+  "position": "Publish costs and comparisons before switching providers.",
+  "check": "Year-to-year contract: late 2027"
+ },
+ {
+  "id": "holiday",
+  "title": "Holiday landfill and office hours",
+  "theme": "Services",
+  "status": "Open",
+  "position": "2 p.m. closings on the Eves and a holiday policy for the term.",
+  "check": "Fall 2027"
+ },
+ {
+  "id": "donations",
+  "title": "Community donations",
+  "theme": "Services",
+  "status": "Open",
+  "position": "Review the purpose; make contributions meaningful or end the program.",
+  "check": "2027 budget"
+ },
+ {
+  "id": "planning",
+  "title": "Birchgrove zoning and follow-ups",
+  "theme": "Services",
+  "status": "Watching",
+  "position": "Approve if planning requirements are met, then follow up on the other recommendations.",
+  "check": ""
+ },
+ {
+  "id": "bill140",
+  "title": "Bill 140 correspondence",
+  "theme": "Services",
+  "status": "Watching",
+  "position": "Requested items should appear on the agenda asked for.",
+  "check": ""
+ },
+ {
+  "id": "conduct",
+  "title": "Council conduct, preparation and public trust",
+  "theme": "People and conduct",
+  "status": "Watching",
+  "position": "Give credit for prepared, probing work and support councillors as they learn.",
+  "check": ""
+ }
+]
